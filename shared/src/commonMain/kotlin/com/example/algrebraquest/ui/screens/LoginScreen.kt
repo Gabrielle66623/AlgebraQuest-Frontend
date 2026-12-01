@@ -96,7 +96,7 @@ private val USERNAME_REGEX = Regex("^[A-Za-z0-9_.-]{3,20}$")
 private const val MIN_PASSWORD = 8
 
 private fun usernameError(v: String): String? = when {
-    v.isBlank() -> "El usuario es obligatorio PRUEBA123"
+    v.isBlank() -> "El usuario es obligatorio"
     !USERNAME_REGEX.matches(v.trim()) -> "3 a 20 caracteres: letras, números, punto, guion o guion bajo"
     else -> null
 }
@@ -277,21 +277,6 @@ private fun AqHtmlHeader(
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Text(
-                    "Alma Daniela \n Bienvenidos a",
-                    style = TextStyle(
-                        color = TitlePrimary,
-                        fontSize = 26.sp,
-                        fontWeight = FontWeight.ExtraBold,
-                        letterSpacing = (-0.5).sp,
-                        shadow = Shadow(
-                            color = Color.Black.copy(alpha = 0.48f),
-                            offset = Offset(0f, 3f),
-                            blurRadius = 12f,
-                        ),
-                    ),
-                )
-                Spacer(Modifier.height(2.dp))
-                Text(
                     "Bienvenidos a",
                     style = TextStyle(
                         color = TitlePrimary,
@@ -311,21 +296,6 @@ private fun AqHtmlHeader(
                     style = TextStyle(
                         color = TitleAccent,
                         fontSize = 32.sp,
-                        fontWeight = FontWeight.Black,
-                        letterSpacing = (-0.8).sp,
-                        shadow = Shadow(
-                            color = Color.Black.copy(alpha = 0.55f),
-                            offset = Offset(0f, 4f),
-                            blurRadius = 16f,
-                        ),
-                    ),
-                )
-                Spacer(Modifier.height(1.dp))
-                Text(
-                    "Eduardo Baruch",
-                    style = TextStyle(
-                        color = TitleAccent,
-                        fontSize = 20.sp,
                         fontWeight = FontWeight.Black,
                         letterSpacing = (-0.8).sp,
                         shadow = Shadow(
@@ -459,7 +429,7 @@ private fun WelcomeScreen(onContinue: () -> Unit, modifier: Modifier) {
 
             ) {
                 Text(
-                    text = "KEVIN GABRIEL\nUPT",
+                    text = "UPT",
                     style = TextStyle(
                         color = UptColor,
                         fontSize = 36.sp,
